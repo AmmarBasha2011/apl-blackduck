@@ -1,20 +1,20 @@
 {
-  "name": "blackduck",
-  "package": "blackduck",
-  "version": "1.0.0",
-  "title": "مكتبة blackduck — مكتبة blackduck للغة APL للغة APL",
-  "description": "مكتبة blackduck للغة APL. كلمات عربية للغة APL تلف حزمة blackduck.",
-  "entry": "blackduck_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blackduck"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blackduck"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blackduck"
+ "name": "blackduck",
+ "package": "blackduck",
+ "version": "1.0.0",
+ "title": "مكتبة blackduck للغة APL",
+ "description": "مكتبة blackduck للغة APL. كلمات عربية للغة APL تلف حزمة blackduck.",
+ "entry": "blackduck_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blackduck"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blackduck"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blackduck"
 }
