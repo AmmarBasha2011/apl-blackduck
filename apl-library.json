@@ -3,7 +3,7 @@
  "package": "blackduck",
  "version": "1.0.0",
  "title": "مكتبة blackduck للغة APL",
- "description": "مكتبة blackduck للغة APL. كلمات عربية للغة APL تلف حزمة blackduck.",
+ "description": "التعامل مع واجهة Black Duck بأسماء عربية: المصادقة بالرمز أو بالكوكيز.",
  "entry": "blackduck_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
